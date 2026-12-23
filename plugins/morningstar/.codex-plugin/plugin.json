@@ -1,7 +1,7 @@
 {
-  "name": "Morningstar",
-  "version": "1.0.1",
-  "description": "Morningstar fund research plugin for screening, summarizing, and comparing funds and ETFs using the Morningstar ChatGPT app.",
+  "name": "morningstar",
+  "version": "1.0.2",
+  "description": "Morningstar fund research plugin for screening, summarizing, comparing, and rating funds and ETFs, plus datapoint lookup and product-involvement screening, using the Morningstar ChatGPT app.",
   "author": {
     "name": "Morningstar",
     "url": "https://www.morningstar.com"
@@ -17,19 +17,20 @@
     "screening"
   ],
   "skills": "./skills/",
-  "apps": "./.app.json",
+  "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "Morningstar",
-    "shortDescription": "Screen, summarize, and compare funds with the Morningstar app.",
-    "longDescription": "Bundled Morningstar fund workflows for Codex: production screening with normalization, fund returns screening, single-fund deep summaries, and side-by-side comparison for 2 to 4 funds. The plugin links to the reviewed Morningstar ChatGPT app for authenticated data access and includes explicit data-availability disclosures.",
+    "shortDescription": "Analyze investments",
+    "longDescription": "Bundled Morningstar fund workflows for Codex: production screening with normalization, fund returns screening, single-fund deep summaries, side-by-side comparison for 2 to 4 funds, Medalist Rating analysis, datapoint name lookup, and fund product-involvement screening against Sustainalytics data. The plugin links to the reviewed Morningstar ChatGPT app for authenticated data access.",
     "developerName": "Morningstar",
-    "category": "Research",
+    "category": "Finance",
     "capabilities": [
       "Interactive",
       "Read",
       "Write"
     ],
-    "websiteURL": "https://www.morningstar.com",
+    "websiteURL": "https://www.morningstar.com/business/products/direct/direct-ai",
+    "supportURL": "https://www.morningstar.com/business/products/direct/direct-ai",
     "privacyPolicyURL": "https://www.morningstar.com/company/privacy-center/privacy-policy",
     "termsOfServiceURL": "https://www.morningstar.com/company/terms-and-conditions",
     "defaultPrompt": [
@@ -39,7 +40,6 @@
     ],
     "brandColor": "#E4572E",
     "composerIcon": "./assets/app-icon.png",
-    "logo": "./assets/app-icon.png",
-    "screenshots": []
+    "logo": "./assets/app-icon.png"
   }
 }

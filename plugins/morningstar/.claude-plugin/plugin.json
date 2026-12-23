@@ -1,11 +1,21 @@
 {
   "name": "morningstar",
-  "description": "The Morningstar plugin enables financial analysis using Morningstar's proprietary data and research through the Morningstar MCP server.",
-  "version": "1.0.0",
+  "displayName": "Morningstar",
+  "description": "Morningstar fund research plugin for screening, summarizing, comparing, and rating funds and ETFs, plus datapoint lookup and product-involvement screening.",
+  "version": "1.0.1",
   "author": {
     "name": "Morningstar",
     "url": "https://www.morningstar.com"
   },
-  "homepage": "https://www.morningstar.com/business/products/direct-ai-solutions",
-  "repository": "https://github.com/Morningstar/morningstar-plugins"
+  "homepage": "https://www.morningstar.com",
+  "repository": "https://github.com/Morningstar/morningstar-plugins",
+  "license": "MIT",
+  "keywords": [
+    "morningstar",
+    "funds",
+    "etf",
+    "research",
+    "screening"
+  ],
+  "icon": "./assets/app-icon.png"
 }

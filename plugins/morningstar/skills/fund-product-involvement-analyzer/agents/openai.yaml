@@ -1,0 +1,16 @@
+interface:
+  display_name: "Fund Product Involvement Analyzer"
+  short_description: "Screen fund holdings for product involvement"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.png"
+  brand_color: "#E4572E"
+  default_prompt: "Check VOO's top holdings for thermal coal involvement."
+policy:
+  allow_implicit_invocation: false
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "morningstar"
+      description: "Morningstar MCP server"
+      transport: "streamable_http"
+      url: "https://mcp.morningstar.com/mcp"
